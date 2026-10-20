@@ -1,5 +1,4 @@
-# 💫 About Me:
-🔭 I’m currently working on Nerv : Crisis<br>🤝 I’m looking for help with the game I am making<br>🌱 I’m currently learning python
+# 💫 About Me
 
 
 ## 🌐 Socials:
