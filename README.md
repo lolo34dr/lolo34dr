@@ -1,36 +1,20 @@
-# Salut, moi c’est CYZ 👋
+# 💫 About Me
 
-Je crée des applications, des jeux et des outils autour de mes idées. J’aime explorer le développement logiciel, le web et les projets qui mêlent code et matériel.
+## 🌐 Socials:
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/0_cyz_0) [![Twitch](https://img.shields.io/badge/Twitch-%239146FF.svg?logo=Twitch&logoColor=white)](https://twitch.tv/hokkaido_gaming)
 
-## Mes projets
+## 💻 Tech Stack:
+![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white) ![Node.js](https://img.shields.io/badge/node.js-6DA55F?style=flat&logo=node.js&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-07405E?style=flat&logo=sqlite&logoColor=white) ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat&logo=arduino&logoColor=white) ![Git](https://img.shields.io/badge/git-F05032?style=flat&logo=git&logoColor=white)
 
-| Projet | Description | Technologies |
-| --- | --- | --- |
-| [DeckPilot](https://github.com/lolo34dr/deckpilot) | Application Windows pour configurer et utiliser un macropad, avec outils dédiés au firmware. | C#, WPF, Arduino |
-| [Nerv-Crisis](https://github.com/lolo34dr/Nerv-Crisis) | Jeu d’arcade développé avec Pygame. | Python, Pygame |
-| [OrganiseTesCours](https://github.com/lolo34dr/OrganiseTesCours) | Application de bureau pour organiser les cours, documents et révisions. | Python, Tkinter, SQLite |
-| [CubeCraft](https://github.com/lolo34dr/cubecraft) | Site web statique adaptatif, disponible en plusieurs langues. | HTML, CSS, JavaScript |
+## 📊 GitHub Stats:
+![](https://github-readme-stats.vercel.app/api?username=lolo34dr&show_icons=true&theme=dark&hide_border=true)<br/>
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=lolo34dr&theme=dark&hide_border=true&layout=compact)
 
-## Technologies
+## 🏆 GitHub Trophies
+![](https://github-profile-trophy.vercel.app/?username=lolo34dr&theme=radical&no-frame=false&no-bg=false&margin-w=4)
 
-![Python](https://img.shields.io/badge/Python-3670A0?style=flat&logo=python&logoColor=ffdd54)
-![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=csharp&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat&logo=javascript&logoColor=F7DF1E)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=flat&logo=node.js&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-07405E?style=flat&logo=sqlite&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat&logo=arduino&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+---
+[![](https://visitcount.itsvg.in/api?id=lolo34dr&icon=0&color=6)](https://visitcount.itsvg.in)
 
-## Me retrouver
-
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white)](https://instagram.com/0_cyz_0)
-[![Twitch](https://img.shields.io/badge/Twitch-9146FF?style=flat&logo=twitch&logoColor=white)](https://twitch.tv/hokkaido_gaming)
-[![PayPal](https://img.shields.io/badge/Soutenir%20sur%20PayPal-00457C?style=flat&logo=paypal&logoColor=white)](https://paypal.me/CYZsofwareGame)
-
-## Statistiques GitHub
-
-![Statistiques GitHub](https://github-readme-stats.vercel.app/api?username=lolo34dr&show_icons=true&theme=dark&hide_border=true)
-![Langages les plus utilisés](https://github-readme-stats.vercel.app/api/top-langs/?username=lolo34dr&layout=compact&theme=dark&hide_border=true)
+## 💰 You can help me by donating
+[![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/CYZsofwareGame)
