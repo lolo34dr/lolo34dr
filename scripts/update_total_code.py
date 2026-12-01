@@ -125,11 +125,28 @@ def main():
         for repository in repositories:
             total += count_repository_lines(repository, checkout_dir)
 
-    updated = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    now = datetime.now(timezone.utc)
+    updated = now.strftime("%Y-%m-%d")
+    cache_version = now.strftime("%Y%m%d%H%M%S")
     pathlib.Path("total-code.svg").write_text(
         make_badge(total, len(repositories), updated),
         encoding="utf-8",
     )
+
+    readme_path = pathlib.Path("README.md")
+    readme = readme_path.read_text(encoding="utf-8")
+    badge_label = "![Total lines of code across public repositories]"
+    if readme.count(badge_label) != 1:
+        raise RuntimeError("Expected exactly one total-code badge in README.md")
+    badge_start = readme.index(badge_label)
+    link_end = readme.index(")", badge_start)
+    readme = (
+        readme[:badge_start]
+        + f"{badge_label}(total-code.svg?v={cache_version})"
+        + readme[link_end + 1 :]
+    )
+    readme_path.write_text(readme, encoding="utf-8")
+
     print(
         f"Counted {total:,} code lines across "
         f"{len(repositories)} public non-fork repositories."

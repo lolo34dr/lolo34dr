@@ -29,7 +29,7 @@
 
 <div align="center">
 
-![Total lines of code across public repositories](total-code.svg)
+![Total lines of code across public repositories](total-code.svg?v=20261201-refresh)
 
 </div>
 
