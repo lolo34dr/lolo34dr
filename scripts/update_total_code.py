@@ -76,6 +76,7 @@ def count_repository_lines(repository, checkout_dir):
             "cloc",
             "--json",
             f"--exclude-dir={EXCLUDED_DIRS}",
+            "--include-ext=rs,py,pyw,cs,cpp,h,hpp,c,html,css,js,jsx,ts,tsx,bat,cmd,ps1,sh,iss,gd,gdshader,java,go,php,rb,lua,vue,svelte,sql,ino",
             "--exclude-ext=lock,map",
             "--not-match-f=(^|/)[^/]*\\.min\\.(js|css)$",
             str(destination),
