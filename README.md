@@ -29,9 +29,18 @@
 
 <div align="center">
 
-<a href="https://github.com/lolo34dr">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lolo34dr&layout=compact&theme=dark&hide_border=true" alt="Most used programming languages" />
-</a>
+| Langage | Part du code |
+| :--- | ---: |
+| C# | 56,10 % |
+| Python | 23,68 % |
+| PowerShell | 9,04 % |
+| **Rust** | **4,48 %** |
+| TypeScript | 1,92 % |
+| C++ | 1,72 % |
+| Inno Setup | 1,44 % |
+| CSS | 1,40 % |
+
+*Top 8 par volume de code détecté par GitHub dans les dépôts publics hors forks, au 1er décembre 2026.*
 
 </div>
 
