@@ -25,6 +25,14 @@
 
 </div>
 
+## 📈 Total Lines of Code
+
+<div align="center">
+
+![Total lines of code across public repositories](total-code.svg)
+
+</div>
+
 ## 📊 Most Used Languages
 
 <div align="center">
