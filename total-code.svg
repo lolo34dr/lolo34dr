@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="285" height="28" role="img" aria-label="Public repository code: 320,412 lines">
-  <title>Public repository code: 320,412 lines, across 10 public non-fork repositories, updated 2026-12-22</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="285" height="28" role="img" aria-label="Public repository code: 324,463 lines">
+  <title>Public repository code: 324,463 lines, across 11 public non-fork repositories, updated 2026-12-23</title>
   <linearGradient id="g" x2="0" y2="100%">
     <stop offset="0" stop-color="#555"/>
     <stop offset="1" stop-color="#333"/>
@@ -10,6 +10,6 @@
     <rect x="174" width="111" height="28" fill="#176ba0"/>
     <rect width="285" height="28" fill="url(#g)" opacity=".18"/>
     <text x="87.0" y="18" fill="#fff" text-anchor="middle">Public repository code</text>
-    <text x="229.5" y="18" fill="#fff" text-anchor="middle">320,412 lines</text>
+    <text x="229.5" y="18" fill="#fff" text-anchor="middle">324,463 lines</text>
   </g>
 </svg>
